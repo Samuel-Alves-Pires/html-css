@@ -1,0 +1,7 @@
+loaded_h_0(function(_){var window=this;
+_.h8t=_.y("zLjACb",[]);
+_.w("zLjACb");
+var XQv=class extends _.MYe{constructor(){super("aimNavigateToZeroState")}};var YQv=class extends _.Os{static Sa(){return{}}constructor(a){super(a.Ma)}ka(a){_.ow(a.mb.el());(a=document.querySelector('[data-xid="m3fCN"]')??document.querySelector('[jsname="LNItVb"]'))?a.dispatchEvent(new _.VQv):document.querySelector('[data-xid="Lr04i"]')?.dispatchEvent(new _.VQv)}oa(a){_.ow(a.mb.el());document.querySelector('[data-xid="Lr04i"]')?.dispatchEvent(new XQv)}};YQv.prototype.$wa$JqmUue=function(){return this.oa};YQv.prototype.$wa$ez1Xib=function(){return this.ka};_.Qs(_.h8t,YQv);
+_.x();
+});
+// Google Inc.

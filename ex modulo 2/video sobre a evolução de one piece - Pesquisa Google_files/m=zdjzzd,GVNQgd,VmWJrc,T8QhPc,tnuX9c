@@ -1,0 +1,17 @@
+"use strict";loaded_g_0(function(_){var window=this;
+_.v("zdjzzd");
+var D3d=class extends _.xw{constructor(a){super(a.ha,{ja:new Set([1,2,3])});this.response=a}ba(){}aa(){return super.aa()}da(){return C3d}};D3d.prototype.$wa$p2ggSe=function(){return this.da};D3d.prototype.$wa$QyQmSc=function(){return this.aa};D3d.prototype.$wa$kXCA5e=function(){return this.ba};var C3d=[];_.U(_.x("zdjzzd#PhWVj","zdjzzd",[_.W]),D3d);
+_.O();
+_.v("GVNQgd");
+var Ndf=class extends _.xw{constructor(a){super(a.ha,{ja:new Set([1,2,3])});this.response=a}ba(){var a=_.pw(this,0,"div"),b=_.lq(_.gNa),c=_.lq(_.qv(a,_.Vxd)),d={previewUnitBecomeActive(){try{c().setIsVerticallyFocused(!0)}catch(k){}},previewUnitBecomeInactive(){try{c().setIsVerticallyFocused(!1)}catch(k){}}},e=!1,f=()=>{e||(e=!0,b().then(k=>{k.registerPreviewUnit(d,a.value)}))};_.YF("touchstart",()=>{_.cj&&f()},{passive:!0,once:!0});_.YF("pointerdown",()=>{_.cj&&f()},{passive:!0,once:!0});var g=()=>
+{_.cj&&e&&b().then(k=>{k.userInteractionPerformed(d);try{c().updatePreviewActiveState()}catch(l){}})};this.la("ZUljYd",function(k){(a.value??k.event?.currentTarget)?.style.setProperty("--video-grid-item-line-clamp","6")},{na:!0});this.la("aXD3Gb",function(k){return g(k.event)},{na:!0})}aa(){return super.aa()}da(){return Mdf}};Ndf.prototype.$wa$p2ggSe=function(){return this.da};Ndf.prototype.$wa$QyQmSc=function(){return this.aa};Ndf.prototype.$wa$kXCA5e=function(){return this.ba};
+Ndf.prototype.$wa$ja59ec=function(){return this.previewUnitBecomeInactive};Ndf.prototype.$wa$u7qJ8e=function(){return this.previewUnitBecomeActive};var Mdf=[];_.U(_.x("GVNQgd#N5Ibk","GVNQgd",[_.W]),Ndf);
+_.O();
+_.v("VmWJrc");
+var kBd=class extends _.sw{constructor(a){super(a.ha,{ja:new Set([1,2,3])});this.response=a}ba(){}aa(){return super.aa()}da(){return jBd}};kBd.prototype.$wa$p2ggSe=function(){return this.da};kBd.prototype.$wa$QyQmSc=function(){return this.aa};kBd.prototype.$wa$kXCA5e=function(){return this.ba};var jBd=[];_.U(_.x("VmWJrc#oKpQPe","VmWJrc",[_.W]),kBd);
+_.O();
+_.v("T8QhPc");
+var Kxd=class extends _.sw{constructor(a){super(a.ha,{ja:new Set([1,2,3])});this.response=a}ba(){}aa(){return super.aa()}da(){return Jxd}};Kxd.prototype.$wa$p2ggSe=function(){return this.da};Kxd.prototype.$wa$QyQmSc=function(){return this.aa};Kxd.prototype.$wa$kXCA5e=function(){return this.ba};var Jxd=[];_.U(_.x("T8QhPc#ld5Rme","T8QhPc",[_.W]),Kxd);
+_.O();
+});
+// Google Inc.

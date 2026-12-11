@@ -1,0 +1,10 @@
+loaded_h_0(function(_){var window=this;
+_.Soc=_.y("eX5ure",[_.Kr]);
+_.w("eX5ure");
+_.Toc=class extends _.Os{static Sa(){return{service:{Tb:_.hv}}}constructor(a){super(a.Ma);this.parentElement=null;this.root=this.getRoot().el();this.id=this.getRoot().el().getAttribute("data-id");this.Aa=this.getRoot().el().hasAttribute("data-dc");this.Ba=this.getRoot().el().hasAttribute("data-dw");this.ka=this.getRoot().getData("backDisabled").Wb(!1);this.Tb=a.service.Tb;this.registerContent()}wa(){return this.root}Qb(){}registerContent(){this.trigger("jxvro",{controller:this})}Ca(a){a=a.mb.el();
+this.trigger("dBhwS",{triggerElement:a})}ZGd(a){this.parentElement=a}getId(){return this.id}isDefault(){return this.Aa}hide(){_.Un(this.root,!1)}uIc(a){this.hide();_.$e(this.root)&&this.Tb.Be().Bz(this.root,2).ka(a).log()}show(a){_.Cn(this.root,{display:"block"});var b=this.Va("LBJcic").el(),c=this.Va("X0x7he").el();(b||this.ka)&&c&&(!this.ka&&b&&(a?_.Cn(b,{display:"inline-block"}):_.Un(b,!1)),b=this.Va("vDg59d").el(),this.Ba?(a=a?220:248,b&&(a-=48),_.Cn(c,"width",`${a}px`)):b&&_.Cn(c,"width",`calc(100% - ${48+
+(a?28:0)}px)`))}OXb(a,b){this.show(a);_.$e(this.root)&&this.Tb.Be().Bz(this.root,1).ka(b).log()}O5b(a){var b=a.event.target,c=a.data?.contentId??b.getAttribute("data-id");this.parentElement&&this.Jd(_.iy,this.parentElement,_.lp).then(d=>d.Fa(c,b))}oa(a){var b=a.mb.el();this.parentElement&&this.Jd(_.iy,this.parentElement,_.lp).then(c=>{if(c.Aa.length>0){c.wa.uIc(b);let d=c.Aa.pop(),e=c.Aa.length>0;c.wa=d;d.OXb(e,b)}})}};_.Toc.prototype.$wa$iO11jf=function(){return this.oa};
+_.Toc.prototype.$wa$uOhSee=function(){return this.O5b};_.Toc.prototype.$wa$ZYIfFd=function(){return this.hide};_.Toc.prototype.$wa$paynGb=function(){return this.isDefault};_.Toc.prototype.$wa$pTuYge=function(){return this.getId};_.Toc.prototype.$wa$QQtcRd=function(){return this.Ca};_.Toc.prototype.$wa$CHHOAf=function(){return this.registerContent};_.Toc.prototype.$wa$k4Iseb=function(){return this.Qb};_.Toc.prototype.$wa$xdy80=function(){return this.wa};_.Qs(_.Soc,_.Toc);
+_.x();
+});
+// Google Inc.
