@@ -6,11 +6,18 @@
     <title>Fundo fixo de Tela</title>
     <style>
         body{
-            background-color: black;
+            height: 100vh;
+           /* background-color: black;
             background-image: url(imagens/wallpaper002.jpg);
             background-position: center top;
-            background-repeat: repeat;
-            background-size: contain;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: fixed;*/
+
+            /*Shorthand - background
+                    COLOR > IMAGE > POSITION > REPEAT > [SIZE] > ATTACHMENT*/
+            background: black url(imagens/wallpaper002.jpg) center top no-repeat fixed;
+            background-size: cover;
         }
         main{
             background-color: white;
